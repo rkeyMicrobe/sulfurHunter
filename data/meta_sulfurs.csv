@@ -1,0 +1,82 @@
+"Group","Compound_Name","Empirical_Formula","mz","Column","ionMode","z","column_z","RT_min","C","H","N","O","P","S"
+"Sulfur","Isethionic Acid","C2H6O4S",124.9904,"HILIC",-1,"Neg","HILICNeg",7.2,2,6,0,4,0,1
+"Sulfur","2-mercaptoethanesulfonate (MESNA)","C2H5O3S2",140.9676,"HILIC",-1,"Neg","HILICNeg",2.67,2,5,0,3,0,2
+"Sulfur","Sulfoacetic Acid","C2H4O5S",138.9698,"HILIC",-1,"Neg","HILICNeg",13.9,2,4,0,5,0,1
+"Sulfur","Taurine","C2H7NO3S",124.0064,"HILIC",1,"Pos","HILICPos",10,2,7,1,3,0,1
+"Sulfur","Taurine","C2H7NO3S",124.0064,"HILIC",-1,"Neg","HILICNeg",10,2,7,1,3,0,1
+"Sulfur","3-Sulfopyruvic Acid","C3H4O6S",166.96558,"HILIC",-1,"Neg","HILICNeg",12.92,3,4,0,6,0,1
+"Sulfur","Cysteic Acid","C3H7NO5S",167.9966,"HILIC",-1,"Neg","HILICNeg",12.15,3,7,1,5,0,1
+"Sulfur","(R)-2,3-Dihydroxypropane-1-sulfonate (DHPS)","C3H8O5S",155.0011,"HILIC",-1,"Neg","HILICNeg",10.67,3,8,0,5,0,1
+"Sulfur","Sulfolactic Acid","C3H6O6S",168.9812,"HILIC",-1,"Neg","HILICNeg",13.275,3,6,0,6,0,1
+"Sulfur","L-Homocysteine","C4H9NO2S",136.04268,"HILIC",1,"Pos","HILICPos",8.7,4,9,1,2,0,1
+"Sulfur","N-Acetyl-Taurine","C4H9NO4S",166.0172,"HILIC",-1,"Neg","HILICNeg",3.74,4,8,1,4,0,1
+"Sulfur","Dimethylsulfoniopropionate (DMSP)","C5H10O2S",135.0473,"HILIC",1,"Pos","HILICPos",9.325,5,10,0,2,0,1
+"Amino Acid","Methionine","C5H11NO2S",150.05833,"HILIC",1,"Pos","HILICPos",8.29,5,11,1,2,0,1
+"Amino Acid","Cystine","C6H12N2O4S2",241.03112,"HILIC",1,"Pos","HILICPos",13.1,6,12,2,4,0,2
+"Vitamins","Sulfurol","C6H9NOS",144.04776,"RP",1,"Pos","RPPos",1,6,9,1,1,0,1
+"Sulfur","Cystathionine","C7H14N2O4S",223.07582,"HILIC",1,"Pos","HILICPos",13.14,7,14,2,4,0,1
+"Organic Acid","Lipoic Acid","C8H14O2S2",205.03624,"HILIC",-1,"Neg","HILICNeg",2.42,8,14,0,2,0,2
+"Other","Tropodithietic Acid","C8H4O3S2",212.96746,"RP",1,"Pos","RPPos",6.47,8,4,0,3,0,2
+"Sulfur","Glutathione","C10H17N3O6S",308.09108,"RP",1,"Pos","RPPos",0.87,10,17,3,6,0,1
+"Sulfur","Glutathione","C10H17N3O6S",308.09108,"HILIC",1,"Pos","HILICPos",12,10,17,3,6,0,1
+"Internal Standard","L-Cysteic Acid, D3","C3H(2)3H4NO5S",209.0921,"HILIC",-1,"Neg","HILICNeg",4.345,10,12,2,3,0,0
+"Internal Standard","L-Cysteic Acid, D3","C3H(2)3H4NO5S",209.0921,"RP",1,"Pos","RPPos",1.27,10,12,2,3,0,0
+"Vitamins","Biotin (Vit B7)","C10H16N2O3S",245.09544,"RP",1,"Pos","RPPos",3.75,10,16,2,3,0,1
+"Phytohormones","Camalexin","C11H8N2S",201.0481,"RP",1,"Pos","RPPos",6.96,11,8,2,0,0,2
+"Sulfur","MTA","C11H15N5O3S",298.097387,"RP",1,"Pos","RPPos",2.1,11,15,5,3,0,1
+"Vitamins","Thiamine Monophosphate (Vit B1 Phosphate)","C12H18N4O4PS",345.07809,"HILIC",1,"Pos","HILICPos",11.5,12,18,4,4,1,1
+"Vitamins","Thiamine Monophosphate (Vit B1 Phosphate)","C12H18N4O4PS",345.07809,"RP",1,"Pos","RPPos",0.67,12,18,4,4,1,1
+"Vitamins","Thiamine Pyrophosphate (Vit B1 Phosphate)","C12H19N4O7P2S",425.04442,"HILIC",1,"Pos","HILICPos",13.765,12,19,4,7,2,1
+"Vitamins","Thiamine Pyrophosphate (Vit B1 Phosphate)","C12H19N4O7P2S",425.34141,"RP",1,"Pos","RPPos",0.67,12,19,4,7,2,1
+"Vitamins","Thiamine (Vit B1)","C12H17N4OS",265.1119,"RP",1,"Pos","RPPos",0.69,12,17,4,1,0,1
+"Sulfur","Adenosyl Homocysteine","C14H20N6O5S",385.12886,"HILIC",1,"Pos","HILICPos",10.85,14,20,6,5,0,1
+"Sulfur","Adenosyl Homocysteine","C14H20N6O5S",385.12886,"RP",1,"Pos","RPPos",0.96,14,20,6,5,0,1
+"Sulfur","Adenosyl Methionine","C15H22N6O5S",399.14451,"HILIC",1,"Pos","HILICPos",13.01,15,22,6,5,0,1
+"Sulfur","Adenosyl Methionine","C15H22N6O5S",399.14451,"RP",1,"Pos","RPPos",0.71,15,22,6,5,0,1
+"Nucleic Acid","Acetyl Coenzyme A (Acetyl-CoA)","C23H38N7O17P3S",808.1185,"HILIC",-1,"Neg","HILICNeg",10.84,23,38,7,17,3,1
+"Other","Malonyl Coenzyme A (Malonyl-CoA)","C24H38N7O19P3S",852.1458,"HILIC",-1,"Neg","HILICNeg",13.525,24,38,7,19,3,1
+"Sugar","Propionyl Coenzyme A (Propionyl-CoA)","C24H40N7O17P3S",822.13415,"HILIC",-1,"Neg","HILICNeg",8.83,24,40,7,17,3,1
+"Nucleic Acid","Acetoacetyl Coenzyme A (Acetoacetyl-CoA)","C25H40N7O18P3S",850.12906,"HILIC",-1,"Neg","HILICNeg",10.6,25,40,7,18,3,1
+"Other","Crotonyl Coenzyme A (Crotonyl-CoA)","C25H40N7O17P3S",834.13415,"HILIC",-1,"Neg","HILICNeg",8.45,25,40,7,17,3,1
+"Other","Hydroxybutyryl coenzyme A (Hydroxybutyryl-CoA)","C25H42N7O18P3S",852.1098,"HILIC",-1,"Neg","HILICNeg",11.545,25,42,7,18,3,1
+"Other","Methylmalonyl Coenzyme A (Methylmalonyl-CoA)","C25H40N7O19P3S",866.1251,"HILIC",-1,"Neg","HILICNeg",13.18,25,40,7,19,3,1
+"Other","Succinyl Coenzyme A (Succinyl-CoA)","C25H40N7O19P3S",866.12398,"HILIC",-1,"Neg","HILICNeg",12.965,25,40,7,19,3,1
+"Sulfur","(3S)-5-(Dimethylsulfonio)-3-Hydroxypentanoate (Gonyol)","C7H14O3S",179.074191,"HILIC",1,"Pos","HILICPos",8.3,7,14,0,3,0,1
+"Sulfur","2-Hydroxy-4-(methylthio)butyric Acid","C5H10O3S",149.027242,"HILIC",-1,"Neg","HILICNeg",2.69,5,10,0,3,0,1
+"Internal Standard","Acetyl Coenzyme A, 13C2 (Acetyl-CoA, 13C2)","C34H38N7O17P3S",810.1252,"HILIC",-1,"Neg","HILICNeg",10.84,34,38,7,17,3,1
+"Sulfur","Amino Hydroxypropanesulfonate","C3H9NO4S",154.016857,"HILIC",-1,"Neg","HILICNeg",11.5,3,9,1,4,0,1
+"Sulfur","Amino Propanesulfonic Acid","C3H9NO3S",138.022491,"HILIC",-1,"Neg","HILICNeg",11.49,3,9,1,3,0,1
+"Sulfur","Choline Sulfate","C5H13NO4S",184.0638,"HILIC",1,"Pos","HILICPos",7,5,13,1,4,0,1
+"Amino Acid derivative","Cysteinesulfinic Acid","C3H7NO4S",152.001756,"HILIC",-1,"Neg","HILICNeg",10.74,3,7,1,4,0,1
+"Amino Acid derivative","Cysteinesulfinic Acid","C3H7NO4S",154.017406,"HILIC",1,"Pos","HILICPos",7.5,3,7,1,4,0,1
+"Sulfur","Cysteinolic Acid","C3H9NO4S",154.0174039,"HILIC",-1,"Neg","HILICNeg",9.5,3,9,1,4,0,1
+"Amino Acid derivative","Cysteinylgylcine (Cys-Gly)","C5H10N2O3S",179.04904,"HILIC",1,"Pos","HILICPos",8.3,5,10,2,3,0,1
+"Sulfur","Cysteinylgylcine (Cys-Gly), Oxidized","C10H18N4O6S2",355.074605,"HILIC",1,"Pos","HILICPos",13.6,10,18,4,6,0,2
+"Sulfur","Decarboxylated-S-Adenosylmethionine","C14H23N6O3S",355.155235,"RP",1,"Pos","RPPos",10.79,14,23,6,3,0,1
+"Sulfur","Dimethylsulfonioacetate (DMS-Ac)","C4H9O2S",121.032327,"HILIC",1,"Pos","HILICPos",6.5,4,9,0,2,0,1
+"Sulfur","Dimethylsulfoxonium propionate (DMSOP)","C5H11O3S",151.0429,"HILIC",1,"Pos","HILICPos",9.9,5,11,0,3,0,1
+"Amino Acid derivative","Ergothioneine","C9H15N3O2S",230.096324,"HILIC",1,"Pos","HILICPos",9.8,9,15,3,2,0,1
+"Sulfur","Ethanesulfonic Acid","C2H6O3S",108.995942,"HILIC",-1,"Neg","HILICNeg",4.29,2,6,0,3,0,1
+"Sulfur","Glutathione Disulfide, Oxidized","C20H32N6O12S2",613.159793,"RP",1,"Pos","RPPos",13.18,20,32,6,12,0,2
+"Sulfur","Glutathione Disulfide, Oxidized","C20H32N6O12S2",613.159793,"HILIC",1,"Pos","HILICPos",21.3,20,32,6,12,0,2
+"Sulfur","Homocysteine Thiolactone","C4H7NOS",118.032661,"HILIC",1,"Pos","HILICPos",6.4,4,7,1,1,0,1
+"Sulfur","Homocystine","C8H16N2O4S2",269.062977,"HILIC",1,"Pos","HILICPos",11,8,16,2,4,0,2
+"Sulfur","Hypotaurine","C2H7NO2S",110.027576,"HILIC",1,"Pos","HILICPos",6.2,2,7,1,2,0,1
+"Internal Standard","Isethionic Acid, 13C2","C26H6O4S",126.9981,"HILIC",-1,"Neg","HILICNeg",7.2,26,6,0,4,0,1
+"Sulfur","Keto-alpha-(methylthio)butyric Acid","C5H7O3S",147.011592,"HILIC",-1,"Neg","HILICNeg",2.59,5,7,0,3,0,1
+"Sulfur","L-Cysteinylglycine (Cys-Gly)","C5H10N2O3S",179.04904,"RP",1,"Pos","RPPos",0.74,5,10,2,3,0,1
+"Internal Standard","L-Methionine, D3","C5H13NO2S",153.0771,"HILIC",1,"Pos","HILICPos",7.5,5,13,1,2,0,1
+"Sulfur","Methionine Sulfoxide","C5H11NO3S",166.053791,"HILIC",1,"Pos","HILICPos",7.9,5,11,1,3,0,1
+"Sulfur","Methylthioadenosine","C11H15N5O3S",298.097387,"RP",1,"Pos","RPPos",2.12,11,15,5,3,0,1
+"Sulfur","N-Methyltaurine","C3H9NO3S",140.038141,"HILIC",1,"Pos","HILICPos",7.1,3,9,1,3,0,1
+"Sulfur","Propanesulfonate","C3H7O3S",123.011592,"HILIC",-1,"Neg","HILICNeg",2.81,3,7,0,3,0,1
+"Sulfur","S-Farnesyl-L-Cysteine Methyl Ester","C19H33NO2S",340.231026,"HILIC",1,"Pos","HILICPos",13.1,19,33,1,2,0,1
+"Sulfur","S-Farnesyl-L-Cysteine Methyl Ester","C19H33NO2S",340.231026,"RP",1,"Pos","RPPos",6.36,19,33,1,2,0,1
+"Sulfur","Sulfanilic Acid","C6H7NO3S",172.006841,"HILIC",-1,"Neg","HILICNeg",7.23,6,7,1,3,0,1
+"Internal Standard","Sulfoacetic Acid, 13C2","C26H4O5S",140.9774,"HILIC",-1,"Neg","HILICNeg",13.9,26,4,0,5,0,1
+"Internal Standard","Sulfolactic Acid, 13C3","C26H5O4S",171.9913,"HILIC",-1,"Neg","HILICNeg",13.27,26,5,0,4,0,1
+"Sulfur","Sulfoquinovose","C6H12O8S",243.0174635,"HILIC",-1,"Neg","HILICNeg",10.3,6,12,0,8,0,1
+"Internal Standard","Taurine, D4","C2H11NO3S",128.0325,"HILIC",-1,"Neg","HILICNeg",10,2,11,1,3,0,1
+"Sulfur","Taurocholic Acid","C26H44NNaO7S",516.299499,"HILIC",1,"Pos","HILICPos",1.5,26,44,1,7,0,1
+"Sulfur","Taurocyamine","C3H9N3O3S",168.0437,"HILIC",1,"Pos","HILICPos",12,3,9,3,3,0,1
+"Internal Standard","Thiamine, 13C3 (Vit B1, 13C3)","C60H17N4OS",269.1252,"RP",1,"Pos","RPPos",0.59,60,17,4,1,0,1

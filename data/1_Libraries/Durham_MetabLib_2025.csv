@@ -1,0 +1,390 @@
+Group,Compound_Name,Empirical_Formula,Column,ionMode,Concentration_uM,HILIC_Mix,Parent,Retention_Time,Collision_Energy,Ingalls_Name
+Other,Hydroxyectoine,C6H10N2O3,HILIC,Pos,0.1,Mix2,159.076968,7.7,7.7,Hydroxyectoine
+Internal Standard,"L-Phenylalanine, D8",C9H(2)8H3O2,RP,Pos,0.1,NA,174.136993,0.83,8.1,"L-Phenylalanine, 2H8"
+Internal Standard,"L-Tryptophan, D3",C11H(2)3H9N2O2,RP,Pos,0.1,NA,208.1161,1.95,9.1,"L-Tryptophan, 2H3"
+Internal Standard,"Riboflavin-Dioxopyrimidine, 13C4, 15N2 (Vit B2 derivative, 13C4, 15N2)",C(13)4C13H20N(15)2N2O6,RP,Pos,0.1,NA,383.1531,4.24,14.4,"Riboflavin-dioxopyrimidine, 13C4, 15N2"
+Internal Standard,"Pyridoxal, D3 (Vit B6 derivative, D3)",C8H(2)3H7NO3,RP,Pos,0.2,NA,171.0844,0.79,8,"Pyridoxal, 2H3"
+Internal Standard,"Thiamine, 13C3",C(13)4C8H17N4OS,RP,Pos,0.2,NA,,,,"Thiamine, 13C3"
+Internal Standard,"Thiamine, 13C3 (Vit B1, 13C3)",C(13)4C8H17N4OS,RP,Pos,0.2,NA,269.1252,0.59,11,"Thiamine, 13C3"
+Other,1-Palmitoyl-2-Oleoyl-sn-Glycero-3-Phosphocholine (POPC),C42H82NO8P,RP,Pos,0.25,NA,760.585632,15.33,NA,1-Palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine
+Other,1-Stearoyl-2-Oleoyl-sn-Glycero-3-Phosphoethanolamine (SOPE),C41H79NO8P,RP,Pos,0.25,NA,745.56216,13.77,NA,1-Stearoyl-2-oleoyl-sn-glycero-3-phosphoethanolamine
+Quorum Sensing,2-Heptylquinolin-4(1H)-one (HHQ),C16H21NO,RP,Pos,0.25,NA,244.170139,10.46,NA,2-heptylquinolin-4(1H)-one (HHQ)
+Phytohormones,2-Isopentenyladenine (2iP),C10H13N5,RP,Pos,0.25,NA,203.1170954,4.18,NA,N6-Dimethylallyladenine
+Other,"2,4-Decadienal",C10H16O,RP,Pos,0.25,NA,153.12794,9.4,NA,"2,4-Decadienal"
+Other,"2,4-Octadienal",C8H12O,RP,Pos,0.25,NA,125.09664,7.02,NA,"2,4-Octadienal"
+Phytohormones,3-Indolebutyric Acid,C12H13NO2,RP,Pos,0.25,NA,204.10191,7.22,NA,3-Indolebutyric Acid
+Phytohormones,3-Indolepropionic Acid,C11H11NO2,RP,Pos,0.25,NA,190.08626,6.98,NA,3-Indolepropionic Acid
+Quorum Sensing,3OC10-L-Homoserine Lactone (HSL),C14H23NO4,RP,Pos,0.25,NA,270.170534,7.81,NA,3OC10-HSL
+Quorum Sensing,3OC12-L-Homoserine Lactone (HSL),C16H27NO4,RP,Pos,0.25,NA,298.201834,9.37,NA,3OC12-HSL
+Quorum Sensing,3OC6-L-Homoserine Lactone (HSL),C10H15NO4,RP,Pos,0.25,NA,214.107934,1.87,NA,3OC6-HSL
+Quorum Sensing,3OC8-L-Homoserine Lactone (HSL),C12H19NO4,RP,Pos,0.25,NA,242.139234,5.08,NA,3OC8-HSL
+Quorum Sensing,3OHC12-L-Homoserine Lactone (HSL),C16H29NO4,RP,Pos,0.25,NA,300.217484,8.92,NA,3OHC12-HSL
+Lignin,4-Hydroxybenzaldehyde,C7H6O2,RP,Pos,0.25,NA,122.0367794,3.775,NA,4-hydroxybenzaldehyde
+Other,7-Dehydrocholesterol,C27H44O,RP,Pos,0.25,NA,367.336475,13.54,NA,7-Dehydrocholesterol
+Phytohormones,Abscisic Acid,C15H20O4,RP,Pos,0.25,NA,247.13342,6.52,NA,Abscisic Acid
+Lignin,Acetosyringone,C10H12O4,RP,Pos,0.25,NA,197.081385,5.28,NA,Acetosyringone
+Lignin,Acetovanillone,C9H10O3,RP,Pos,0.25,NA,167.07082,4.82,NA,Acetovanillone
+Other,Acetyl-L-Carnitine,C9H17NO4,RP,Pos,0.25,NA,204.123584,0.82,NA,Acetyl-L-carnitine
+Sulfur,Adenosyl Homocysteine,C14H20N6O5S,RP,Pos,0.25,NA,385.129416,0.96,14.5,Adenosyl homocysteine
+Sulfur,Adenosyl Methionine,C15H22N6O5S,RP,Pos,0.25,NA,399.145064,0.78,14.9,Adenosyl methionine
+Other,Allopurinol,C5H4N4O,RP,Pos,0.25,NA,137.046336,1.29,NA,Allopurinol
+Lignin,Aminobenzoic Acid,C7H7NO2,RP,Pos,0.25,NA,138.055503,1.92,NA,Aminobenzoic Acid
+Other,Arachidonic Acid,C20H32O2,RP,Pos,0.25,NA,305.248055,11.98,NA,Arachidonic Acid
+Vitamins,Biotin (Vit B7),C10H16N2O3S,RP,Pos,0.25,NA,245.096,3.75,10.3,Biotin (Vit B7)
+Other,Butyryl-L-Carnitine,C11H21NO4,RP,Pos,0.25,NA,232.154884,1.34,NA,Butyryl-L-carnitine
+Quorum Sensing,C10-L-Homoserine Lactone (HSL),C14H25NO3,RP,Pos,0.25,NA,256.191269,9.01,NA,C10-HSL
+Quorum Sensing,C12-L-Homoserine Lactone (HSL),C16H29NO3,RP,Pos,0.25,NA,284.222569,10.19,NA,C12-HSL
+Quorum Sensing,C14-L-Homoserine Lactone (HSL),C18H33NO3,RP,Pos,0.25,NA,312.253869,11.07,NA,C14-HSL
+Quorum Sensing,C4-L-Homoserine Lactone (HSL),C8H13NO3,RP,Pos,0.25,NA,172.097369,1.43,NA,C4-HSL
+Quorum Sensing,C6-L-Homoserine Lactone (HSL),C10H17NO3,RP,Pos,0.25,NA,200.128669,3.81,NA,C6-HSL
+Quorum Sensing,C8-L-Homoserine Lactone (HSL),C12H21NO3,RP,Pos,0.25,NA,228.159969,7.15,NA,C8-HSL
+Other,Caffeine,C8H10N4O2,RP,Pos,0.25,NA,195.088201,3.75,NA,Caffeine
+Phytohormones,Camalexin,C11H8N2S,RP,Pos,0.25,NA,201.048645,6.78,8.9,Camalexin
+Other,Carotene,C40H56,RP,Pos,0.25,NA,536.4382,16.16,NA,Carotene
+Quorum Sensing,Cinnamoyl-L-Homoserine Lactone (HSL),C13H13NO3,RP,Pos,0.25,NA,232.097369,5.98,NA,"2-(3,5-Dichlorophenylcarbamoyl)-1,2-dimethylcyclopropane-1-carboxylic acid"
+Vitamins,Coenzyme B12,C72H100CoN18O17P,RP,Pos,0.25,NA,790.3367,5.42,NA,Coenzyme B12
+Other,Coenzyme Q1,C14H18O4,RP,Pos,0.25,NA,251.128335,9.17,NA,Coenzyme Q1
+Other,Coenzyme Q10,C59H90O4,RP,Pos,0.25,NA,863.691735,16.35,NA,Coenzyme Q10
+Vitamins,Cyanocobalamin (Vit B12),C63H88CoN14O14P,RP,Pos,0.25,NA,678.2894,5.03,NA,Cyanocobalamin (Vit B12)
+Vitamins,Desthiobiotin,C10H18N2O3,RP,Pos,0.25,NA,215.139568,4.33,NA,Desthiobiotin
+Vitamins,Dexpanthenol,C9H19NO4,RP,Pos,0.25,NA,206.139234,1.12,NA,Dexpanthenol
+Phytohormones,Dihydrozeatin (DHZ),C10H15N5O,RP,Pos,0.25,NA,221.1276601,2.01,NA,Dihydrozeatin
+Vitamins,Dimethyl-Benzimidazole,C9H10N2,RP,Pos,0.25,NA,147.092223,3.24,NA,Dimethyl-benzimidazole
+Amino Acid Derivative,Dimethyl Glycine,C4H9NO2,RP,Pos,0.25,NA,104.071154,0.71,NA,Dimethylglycine
+Other,Docosahexaenoic Acid (DHA),C22H32O2,RP,Pos,0.25,NA,329.248055,12.05,NA,Docosahexaenoic Acid (DHA)
+Other,Domoic Acid,C15H21NO6,RP,Pos,0.25,NA,312.144714,2.55,NA,Domoic Acid
+Other,Ergosterol,C28H44O,RP,Pos,0.25,NA,379.336475,13.54,NA,Ergosterol
+Lignin,Ethyl-4-Aminobenzoate,C9H11NO2,RP,Pos,0.25,NA,166.086804,3.03,NA,Ethyl 4-aminobenzoate
+Lignin,Ferulic Acid,C10H10O4,RP,Pos,0.25,NA,195.065735,5.46,NA,Ferulic Acid
+Vitamins,Folic Acid (Vit B9),C19H19N7O6,RP,Pos,0.25,NA,442.147508,4.42,NA,Folic Acid (Vit B9)
+Phytohormones,Gibberellin A3 (GA3),C19H22O6,RP,Pos,0.25,NA,346.1416384,5.16,NA,Gibberellin A3
+Phytohormones,Gibberellin A4 (GA4),C19H24O5,RP,Pos,0.25,NA,332.1623739,8.18,NA,Gibberellin A4
+Sulfur,Glutathione,C10H17N3O6S,RP,Pos,0.25,NA,308.091634,0.76,12.1,Glutathione
+Quorum sensing,Homoserine Lactone,C4H7NO2,RP,Pos,0.25,NA,102.055504,0.69,NA,Homoserine lactone
+Vitamins,Hydroxo-B12,C62H89CoN13O15P,RP,Pos,0.25,NA,664.7861,4.4,NA,Hydroxo B12
+Phytohormones,Indole-3-Acetamide,C10H10N2O,RP,Pos,0.25,NA,175.087138,3.75,NA,Indole-3-Acetamide
+Phytohormones,Indole-3-Acetic Acid (IAA),C10H9NO2,RP,Pos,0.25,NA,176.071154,5.03,NA,IAA
+Phytohormones,Indole-3-Carboxylic Acid,C9H7NO2,RP,Pos,0.25,NA,162.055503,5.14,NA,Indole-3-Carboxylic Acid
+Phytohormones,Indole-3-Lactic Acid,C11H11NO3,RP,Pos,0.25,NA,206.081719,4.44,NA,Indole-3-Lactic Acid
+Phytohormones,Indole-3-Methyl Acetate,C11H11NO2,RP,Pos,0.25,NA,190.086804,6.98,NA,Indole-3-Methyl Acetate
+Other,Isobutyryl-L-Carnitine,C11H21NO4,RP,Pos,0.25,NA,232.154884,1.34,NA,Butyryl-L-carnitine
+Phytohormones,Kinetin,C10H9N5O,RP,Pos,0.25,NA,216.088535,3.19,NA,Kinetin
+Amino Acid,Kynurenine,C10H12N2O3,RP,Pos,0.25,NA,209.092618,1.23,NA,Kynurenine
+Sulfur,L-Cysteinylglycine (Cys-Gly),C5H10N2O3S,RP,Pos,0.25,NA,179.04904,0.74,8.3,Cysteinylgylcine (Cys-Gly)
+Other,Melatonin,C13H16N2O2,RP,Pos,0.25,NA,233.129003,6.12,NA,Melatonin
+Other,Menaquinone (Vit K2),C31H40O2,RP,Pos,0.25,NA,445.310655,13.94,NA,Menaquinone (Vit K2)
+Vitamins,Methyl-B12,C63H91CoN13O14P,RP,Pos,0.25,NA,672.8011,6.28,NA,Methyl B12
+Phytohormones,Methyl-Indole-3-Carboxylate,C10H9NO2,RP,Pos,0.25,NA,176.071154,7.04,NA,Methyl-indole-3-carboxylate
+Sulfur,Methylthioadenosine,C11H15N5O3S,RP,Pos,0.25,NA,298.097387,2.12,11.8,Methylthioadenosine
+Other,Monensin,C36H61NaO11,RP,Pos,0.25,NA,693.418985,11.62,NA,Monesin
+Vitamins,Nicotinic Acid (Vit B3),C6H5NO2,RP,Pos,0.25,NA,124.039854,0.84,NA,Nicotinic acid (Vit B3)
+Lignin,p-Coumaric Acid,C9H8O3,RP,Pos,0.25,NA,165.05517,5,NA,p-Coumaric Acid
+Quorum Sensing,p-Coumoroyl-L-Homoserine Lactone (HSL),C13H13NO4,RP,Pos,0.25,NA,248.092284,5.07,NA,p-Coumoroyl-HSL
+Vitamins,Pantothenic Acid (Vit B5),C9H17NO5,RP,Pos,0.25,NA,220.118498,1.13,NA,Pantothenic Acid (Vit B5)
+Amino Acid,Phenylalanine,C9H11NO2,RP,Pos,0.25,NA,166.086804,1.12,NA,Phenylalanine
+Other,Phylloquinone (Vit K1),C31H46O2,RP,Pos,0.25,NA,451.357605,14.58,NA,Phylloquinone (Vit K1)
+Other,Propionyl-L-Carnitine,C10H19NO4,RP,Pos,0.25,NA,218.139234,0.99,NA,Propionyl-L-carnitine
+Vitamins,Pyridoxal (Vit B6 derivative),C8H9NO3,RP,Pos,0.25,NA,168.066069,0.81,NA,Pyridoxal
+Vitamins,Pyridoxal Phosphate (Vit B6 derivative),C8H10NO6P,RP,Pos,0.25,NA,248.032402,0.8,NA,Pyridoxal Phosphate
+Vitamins,Pyridoxamine,C8H12N2O2,RP,Pos,0.25,NA,169.097703,0.67,NA,Pyridoxamine
+Vitamins,Pyridoxine (Vit B6),C8H11NO3,RP,Pos,0.25,NA,170.081719,0.84,NA,Pyridoxine (Vit B6)
+Vitamins,Retinoic Acid,C20H28O2,RP,Pos,0.25,NA,301.216755,11.8,NA,Retinoic Acid
+Vitamins,Riboflavin (Vit B2),C17H20N4O6,RP,Pos,0.25,NA,377.146111,4.28,NA,Riboflavin (Vit B2)
+Lignin,Sinapic Acid,C11H12O5,RP,Pos,0.25,NA,225.0763,5.72,NA,Sinapic Acid
+Other,Squalene,C30H50,RP,Pos,0.25,NA,411.399075,14.8,NA,Squalene
+Vitamins,Sulfurol,C6H9NOS,RP,Pos,0.25,NA,144.048311,0.89,7.2,Sulfurol
+Lignin,Syringaldehyde,C9H10O4,RP,Pos,0.25,NA,183.065735,4.95,NA,Syringaldehyde
+Lignin,Syringic Acid,C9H10O5,RP,Pos,0.25,NA,199.06065,4.36,NA,Syringic Acid
+Vitamins,Thiamine (Vit B1),C12H17N4OS,RP,Pos,0.25,NA,265.1123,0.69,10.9,Thiamine (Vit B1)
+Vitamins,Thiamine Monophosphate (Vit B1 Phosphate),C12H18N4O4PS,RP,Pos,0.25,NA,345.078641,0.67,13.3,Thiamine monophosphate
+Vitamins,Thiamine Pyrophosphate (Vit B1 Phosphate),C12H19N4O7P2S,RP,Pos,0.25,NA,425.044969,0.67,15.7,Thiamine pyrophosphate
+Vitamins,Tocopherol (Vit E),C29H50O2,RP,Pos,0.25,NA,431.3889,14.19,15.8,Tocopherol (Vit E)
+Vitamins,Tocotrienol,C29H44O2,RP,Pos,0.25,NA,425.341955,13.54,NA,Tocotrienol
+Lignin,trans-Cinnamic Acid,C9H8O2,RP,Pos,0.25,NA,131.04969,5.98,NA,trans-Cinnamic acid
+Other,Trolox,C14H18O4,RP,Pos,0.25,NA,250.1205091,7,NA,Coenzyme Q1
+Other,Tropodithietic Acid,C8H4O3S2,RP,Pos,0.25,NA,212.968013,5.84,9.3,Tropodithietic acid
+Phytohormones,Tryptamine,C10H12N2,RP,Pos,0.25,NA,161.107872,2.4,NA,Tryptamine
+Amino Acid,Tryptophan,C11H12N2O2,RP,Pos,0.25,NA,205.097703,1.96,NA,Tryptophan
+Phytohormones,Tryptophol,C10H11NO,RP,Pos,0.25,NA,162.091889,4.99,NA,Tryptophol
+Lignin,Vanillic Acid,C8H8O4,RP,Pos,0.25,NA,169.050085,3.71,NA,Vanillic Acid
+Lignin,Vanillin,C8H8O3,RP,Pos,0.25,NA,153.05517,4.3,NA,Vanillin
+Nucleic Acid,Xanthine,C5H4N4O2,RP,Pos,0.25,NA,153.041251,1.04,NA,Xanthine
+Phytohormones,Zeatin,C10H13N5O,RP,Pos,0.25,NA,219.1120101,2.02,NA,Zeatin
+Amino Acid derivative,Agmatine,C5H14N4,RP,Pos,0.5,NA,131.129671,0.69,NA,Agmatine
+Sulfur,Decarboxylated-S-Adenosylmethionine,C14H23N6O3S,RP,Pos,0.5,NA,355.155235,10.79,13.6,Decarboxylated S-Adenosylmethionine
+Sulfur,"Glutathione Disulfide, Oxidized",C20H32N6O12S2,RP,Pos,0.5,NA,613.159793,13.18,21.3,Glutathione disulfide
+Phytohormones,Indoleacrylic Acid,C11H9NO2,RP,Pos,0.5,NA,188.071154,6.78,NA,Indoleacrylic acid
+Internal Standard,"Isethionic Acid, 13C2",C(13)2H6O4S,HILIC,Neg,0.5,NA,126.9981,7.2,6.7,"Isethionic acid, 13C2"
+Internal Standard,"L-Isoleucine, 15N",C6H13N(15)O2,HILIC,Pos,0.5,NA,133.0989,6.9,6.9,"L-Isoleucine, 15N"
+Redox,Riboflavin Monophosphate (Vit B2 Phosphate),C17H21N4O9P,RP,Pos,0.5,NA,455.096794,3.1,NA,Riboflavin Monophosphate
+Sulfur,S-Farnesyl-L-Cysteine Methyl Ester,C19H33NO2S,RP,Pos,0.5,NA,340.231026,6.36,13.1,S-Farnesyl-L-cysteine Methyl Ester
+Amino Acid derivative,Stachydrine,C7H13NO2,HILIC,Pos,0.5,Mix1,144.102454,7.2,7.2,Stachydrine hydrochloride
+Other,Trigonelline,C7H7NO2,HILIC,Pos,0.5,Mix1,138.055503,7,7,Trigonelline
+Phytohormones,3-Indoleacetonitrile,C10H8N2,RP,Pos,0.75,NA,157.076573,6.69,NA,3-Indoleacetonitrile
+Lignin,Caffeic Acid,C9H8O4,RP,Pos,0.75,NA,180.0422587,4.83,NA,Caffeic acid
+Internal Standard,"Acetyl Coenzyme A, 13C2 (Acetyl-CoA, 13C2)",C21C(13)2H38N7O17P3S,HILIC,Neg,1,NA,810.1252,10.84,27.2,"Acetyl-CoA, 13C2"
+Internal Standard,"Adenine, 15N2",C5H5N(15)2N3,HILIC,Pos,1,NA,138.0564,7,7,"Adenine, 15N2"
+Internal Standard,"Arsenobetaine, 13C2",C(13)2C3H12AsO2,HILIC,Pos,1,NA,181.0114,8.3,8.3,"Arsenobetaine, 13C2"
+Vitamins,Ascorbic Acid (Vitamin C),C6H8O6,RP,Pos,1,NA,176.032088,0.8,NA,Ascorbic Acid (Vit C)
+Internal Standard,"Betaine, 13C5-15N",C(13)5H11N(15)O2,HILIC,Pos,1,NA,124.1006,6.6,6.6,"Glycine betaine, 13C5, 15N"
+Other,Carnitine,C7H15NO3,HILIC,Pos,1,Mix1,162.113019,7.8,7.8,Carnitine
+Internal Standard,"DL-Proline, D7",C5H3H(2)7NO2,HILIC,Pos,1,NA,123.1145,6.6,6.6,"DL-Proline, D7"
+Internal Standard,"DL-Valine, D8",C5H4H(2)8NO2,HILIC,Pos,1,NA,126.1365,6.7,6.7,"L-Valine, 2H8"
+Other,Eicosapentaenoic Acid (EPA),C20H30O2,RP,Pos,1,NA,303.232404,12.05,NA,Eicosapentaenoic Acid (EPA)
+Vitamins,Ergocalciferol (Vit D2),C28H44O,RP,Pos,1,NA,397.34704,13.53,NA,Ergocalciferol (Vit D2)
+Internal Standard,"L-Cysteic Acid, D3",C3H(2)3H4NO5S,HILIC,Neg,1,NA,171.0161,12.15,8,"L-Cysteic acid, 2H3"
+Internal Standard,"L-Methionine, D3",C5H(2)3H8NO2S,HILIC,Pos,1,NA,153.0771,7.5,7.5,"L-Methionine, D3"
+Internal Standard,"Sulfolactic Acid, 13C3",C(13)2H5O4S,HILIC,Neg,1,NA,171.9913,13.27,8.1,"3-Sulfolactate, 13C3"
+Internal Standard,"Taurine, D4",C2H(2)4H3NO3S,HILIC,Neg,1,NA,128.0325,10,6.7,"Taurine, 2H4"
+Lignin,"3,4-Dihydroxybenzoic Acid",C7H5O4,RP,Pos,1.25,NA,153.018785,2.55,NA,"3,4-Dihydroxybenzoic acid"
+Nucleic Acid,cyclic-di-Guanosine Monophosphate (cyclic di-GMP),C20H24N10O14P2,HILIC,Neg,2,Mix2,689.087051,13.74,23.6,"3',5'-Cyclic diGMP"
+Internal Standard,"Cytosine, 13C2-15N3",C(13)2C2H5N(15)3O,HILIC,Pos,2,NA,117.0489,6.4,6.4,"Cytosine, 13C2, 15N3"
+Internal Standard,"Docosahexaenoic Acid, D5 (DHA, D5)",C22H28H(2)5O2,RP,Pos,2,NA,334.2789,12.03,12.9,"Docosahexaenoic acid, 2H5"
+Internal Standard,"Guanine, 13C-15N2",C(13)C4H5N(15)2N3O,HILIC,Pos,2,NA,155.0547,7.6,7.6,"Guanine, 13C, 15N2"
+Internal Standard,"Guanosine Monophosphate, 15N5 (GMP, 15N5)",C10H13N(15)5O8P,HILIC,Neg,2,NA,367.0364,13.85,13.9,"Guanosine monophosphate, 15N5"
+Internal Standard,"DL-Histidine, 15N",C6H9N3N(15)O2,HILIC,Pos,2.5,NA,157.0738,7.6,7.6,"DL-Histidine, 15N"
+Internal Standard,"Sulfoacetic Acid, 13C2",C(13)2H4O5S,HILIC,Neg,2.5,NA,140.9774,13.9,7.1,"Sulfoacetic acid, 13C2"
+Internal Standard,"Tryptamine Hydrochloride, D4",C10H(2)4H8N2,RP,Pos,2.5,NA,,,,"Tryptamine Hydrochloride, D4"
+Internal Standard,"Tryptamine, D4",C10H(2)4H8N2,RP,Pos,2.5,NA,165.1325,1.53,7.9,"Tryptamine, 2H4"
+Other,Succinic Semialdehyde,C4H6O3,HILIC,Neg,3.5,Mix1,101.02387,6.51,5.9,Succinic semialdehyde
+Other,(3-Carboxypropyl)trimethylammonium (TMAB),C7H16NO2,RP,Pos,4,Mix1,146.118104,7.3,7.3,(3-Carboxypropyl)trimethylammonium (TMAB)
+Sulfur,(3S)-5-(Dimethylsulfonio)-3-Hydroxypentanoate (Gonyol),C7H14O3S,HILIC,Pos,4,Mix1,179.074191,8.3,8.3,Gonyol
+Sulfur,"(R)-2,3-Dihydroxypropane-1-sulfonate (DHPS)",C3H8O5S,HILIC,Neg,4,Mix2,155.0014195,9.8,7.6,"(R)-2,3-Dihydroxypropane-1-sulfonate"
+Quorum sensing,2-Heptyl-3-Hydroxy-4-Quinolone (PQS),C16H21NO2,HILIC,Pos,4,Mix1,260.165054,10.7,10.7,2-Heptyl-3-hydroxy-4-quinolone (PQS)
+Sulfur,2-mercaptoethanesulfonate (MESNA),C2H5O3S2,HILIC,Neg,4,Mix2,140.968013,2.67,7.1,2-mercaptoethanesulfonate (MESNA)
+Sulfur,3-Sulfopyruvic Acid,C3H4O6S,HILIC,Neg,4,Mix2,166.965037,12.92,7.9,3-Sulfopyruvic acid
+Amino Acid derivative,4-Hydroxyisoleucine,C6H13NO3,HILIC,Neg,4,Mix1,146.081719,8.34,7.3,4-Hydroxyisoleucine
+Amino Acid derivative,4-Hydroxyisoleucine,C6H13NO3,HILIC,Pos,4,Mix1,148.097369,7.3,7.3,4-Hydroxyisoleucine
+Nucleic Acid,5-Methylcytosine,C5H7N3O,HILIC,Pos,4,Mix2,126.066737,6.7,6.7,5-Methylcytosine
+Nucleic Acid,6-Methyladenine,C6H7N5,HILIC,Pos,4,Mix2,150.07797,7.4,7.4,6-Methyladenine
+Nucleic Acid,Acetoacetyl Coenzyme A (Acetoacetyl-CoA),C25H40N7O18P3S,HILIC,Neg,4,NA,850.128524,10.6,28.4,Acetoacetyl-CoA
+Nucleic Acid,Acetyl Coenzyme A (Acetyl-CoA),C23H38N7O17P3S,HILIC,Neg,4,NA,808.117959,10.84,27.1,Acetyl-CoA
+Other,Acetylcholine,C7H16NO2,HILIC,Pos,4,Mix2,146.118104,7.3,7.3,Acetylcholine
+Amino Acid derivative,Acetylglutamic Acid,C7H11NO5,HILIC,Neg,4,Mix2,188.055899,11.84,8.5,N-Acetyl-L-glutamic acid
+Amino Acid derivative,Acetylglutamic Acid,C7H11NO5,HILIC,Pos,4,Mix2,190.071549,8.6,8.6,N-Acetyl-L-glutamic acid
+Organic Acid,Aconitic Acid,C6H6O6,HILIC,Neg,4,Mix1,173.008615,14.21,8.1,cis-Aconitic acid
+Nucleic Acid,Adenine,C5H5N5,HILIC,Neg,4,Mix1,134.0462,4.72,6.9,Adenine
+Nucleic Acid,Adenine,C5H5N5,HILIC,Pos,4,Mix1,136.06232,7,7,Adenine
+Nucleic Acid,Adenosine,C10H13N5O4,HILIC,Neg,4,Mix2,266.08948,4.46,10.9,Adenosine
+Nucleic Acid,Adenosine,C10H13N5O4,HILIC,Pos,4,Mix2,268.10458,10.9,10.9,Adenosine
+Nucleic Acid,Adenosine Diphosphate (ADP),C10H15N5O10P2,HILIC,Neg,4,Mix2,426.021596,12.09,15.7,Adenosine diphosphate
+Nucleic Acid,Adenosine Monophosphate (AMP),C10H14N5O7P,HILIC,Neg,4,Mix2,346.055262,11.59,13.3,Adenosine monophosphate
+Nucleic Acid,Adenosine Triphosphate (ATP),C10H15N5O10P2,HILIC,Neg,4,Mix2,505.987929,15.35,18.1,Adenosine diphosphate
+Sulfur,Adenosyl Homocysteine,C14H20N6O5S,HILIC,Pos,4,Mix1,385.129416,14.5,14.5,Adenosyl homocysteine
+Sulfur,Adenosyl Methionine,C15H22N6O5S,HILIC,Pos,4,Mix1,399.145066,14.9,14.9,Adenosyl methionine
+Amino Acid,Alanine,C3H7NO2,HILIC,Pos,4,Mix1,90.055504,5.6,5.6,Alanine
+Other,Allopurinol,C5H4N4O,HILIC,Neg,4,Mix1,135.030686,4.16,7,Allopurinol
+Other,Allopurinol,C5H4N4O,HILIC,Pos,4,Mix1,137.046336,7,7,Allopurinol
+Sulfur,Amino Propanesulfonic Acid,C3H9NO3S,HILIC,Neg,4,Mix2,138.022491,11.49,7,3-Aminopropanesulfonate
+Amino Acid derivative,Anserine,C10H16N4O3,HILIC,Neg,4,Mix2,239.114416,8.55,10.1,Anserine
+Amino Acid derivative,Anserine,C10H16N4O3,HILIC,Pos,4,Mix2,241.130066,10.1,10.1,Anserine
+Amino Acid,Arginine,C6H14N4O2,HILIC,Pos,4,Mix1,175.119501,8.2,8.2,Arginine
+Amino Acid,Argininosuccinic Acid,C10H18N4O6,HILIC,Pos,4,Mix1,291.13046,11.6,11.6,Argininosuccinic acid
+Other,Arsenobetaine,C5H11AsO2,HILIC,Pos,4,Mix1,179.005326,8.3,8.3,Arsenobetaine
+Amino Acid,Asparagine,C4H8N2O3,HILIC,Pos,4,Mix1,133.061318,6.9,6.9,Asparagine
+Amino Acid,Aspartic Acid,C4H7NO4,HILIC,Pos,4,Mix1,134.045334,6.9,6.9,Aspartic acid
+Amino Acid,beta-Alanine,C3H7NO2,HILIC,Pos,4,Mix2,90.055504,5.6,5.6,beta-Alanine
+Amino Acid,beta-Glutamic Acid,C5H9NO4,HILIC,Pos,4,Mix2,148.060984,7.3,7.3,beta-Glutamic acid
+Amino Acid derivative,Betaine,C5H11NO2,HILIC,Pos,4,Mix2,118.086804,6.4,6.4,Betaine
+Amino Acid derivative,Betonicine,C7H13NO3,HILIC,Pos,4,Mix1,160.097369,7.7,7.7,Betonicine
+Other,Butyryl-L-Carnitine,C11H21NO4,HILIC,Pos,4,Mix1,232.154884,9.9,9.9,Butyryl-L-carnitine
+Nucleic Acid,Butyrylglycine,C6H11NO3,HILIC,Neg,4,Mix2,144.066069,2.92,7.2,Butyrylglycine
+Amino Acid derivative,Carnosine,C9H14N4O3,HILIC,Neg,4,Mix2,225.098766,10.47,9.7,Carnosine
+Amino Acid derivative,Carnosine,C9H14N4O3,HILIC,Pos,4,Mix2,227.114416,9.7,9.7,Carnosine
+Sugar,Chitobiose,C16H28N2O11,HILIC,Pos,4,Mix2,425.177138,15.7,15.7,Chitobiose
+Vitamins,Choline,C5H14NO,HILIC,Pos,4,Mix1,104.107539,6,6,Choline
+Organic Acid,Citric acid,C6H8O7,HILIC,Neg,4,Mix2,191.01918,15.65,8.6,Citric acid
+Amino Acid,Citrulline,C6H13N3O3,HILIC,Pos,4,Mix1,176.103517,8.2,8.2,Citrulline
+Organic Acid,Creatine,C4H9N3O2,HILIC,Pos,4,Mix1,132.077302,6.9,6.9,Creatine
+Other,Crotonyl Coenzyme A (Crotonyl-CoA),C25H40N7O17P3S,HILIC,Neg,4,NA,834.133609,8.45,27.9,Crotonoyl-CoA
+Nucleic Acid,cyclic-Adenosine Monophosphate (cAMP),C10H12N5O6P,HILIC,Neg,4,Mix2,328.044698,4.06,12.7,"3',5'-Cyclic AMP"
+Nucleic Acid,cyclic-Guanosine Monophosphate (cGMP),C10H12N5O7P,HILIC,Neg,4,Mix2,344.039613,8.8,13.2,"3',5'-Cyclic GMP"
+Sulfur,Cystathionine,C7H14N2O4S,HILIC,Pos,4,Mix2,223.075255,9.6,9.6,Cystathionine
+Sulfur,Cysteic Acid,C3H7NO5S,HILIC,Neg,4,Mix2,167.996671,12.15,7.9,L-Cysteic acid
+Sulfur,"Cysteinylgylcine (Cys-Gly), Oxidized",C10H18N4O6S2,HILIC,Pos,4,Mix1,355.074605,13.6,13.6,"Cysteinylgylcine (Cys-Gly), oxidized"
+Amino Acid,Cystine,C6H12N2O4S2,HILIC,Pos,4,Mix1,241.031677,10.1,10.1,Cystine
+Nucleic Acid,Cytidine,C9H13N3O5,HILIC,Neg,4,Mix2,242.077697,8.55,10.2,Cytidine
+Nucleic Acid,Cytidine,C9H13N3O5,HILIC,Pos,4,Mix2,244.093347,10.2,10.2,Cytidine
+Nucleic Acid,Cytosine,C4H5N3O,HILIC,Neg,4,Mix2,110.035437,7.41,6.2,Cytosine
+Nucleic Acid,Cytosine,C4H5N3O,HILIC,Pos,4,Mix2,112.051087,6.3,6.3,Cytosine
+Nucleic Acid,Deoxyadenosine,C10H13N5O3,HILIC,Pos,4,Mix1,252.109665,10.5,10.5,Deoxyadenosine
+Vitamins,Dexpanthenol,C9H19NO4,HILIC,Pos,4,NA,206.139234,9.1,9.1,Dexpanthenol
+Amino Acid derivative,Dimethyl Glycine,C4H9NO2,HILIC,Pos,4,Mix1,104.071154,6,6,Dimethylglycine
+Sulfur,Dimethylsulfonioacetate (DMS-Ac),C4H9O2S,HILIC,Pos,4,Mix1,121.032327,6.5,6.5,Dimethylsulfonioacetate (DMS-Ac)
+Sulfur,Dimethylsulfoniopropionate (DMSP),C5H10O2S,HILIC,Pos,4,Mix2,135.047977,7,7,Dimethylsulfoniopropionate (DMSP)
+Sulfur,Dimethylsulfoxonium propionate (DMSOP),C5H11O3S,HILIC,Pos,4,Mix2,151.0429,9.9,7.4,Dimethylsulfoxonium propionate
+Amino Acid derivative,Ergothioneine,C9H15N3O2S,HILIC,Pos,4,Mix2,230.096324,9.8,9.8,Ergothioneine
+Sulfur,Ethanesulfonic Acid,C2H6O3S,HILIC,Neg,4,Mix2,108.995942,4.29,6.2,Ethanesulfonic acid
+Lignin,Ethyl Dihydroxybenzoate,C9H10O4,HILIC,Neg,4,Mix2,181.050085,2.08,8.3,Ethyl dihydroxybenzoate
+Redox,Flavin Adenine Dinucleotide (FAD),C27H33N9O15P2,HILIC,Neg,4,Mix2,784.149317,7.59,26.4,Flavin adenine dinucleotide
+Organic Acid,Fumaric Acid,C4H4O4,HILIC,Neg,4,Mix1,115.003135,12.7,6.4,Fumaric acid
+Amino Acid,gamma-Aminobutyric Acid (GABA),C4H9NO2,HILIC,Pos,4,Mix2,104.071154,6,6,gamma-Aminobutyric acid (GABA)
+Organic Acid,Gluconic Acid,C6H12O7,HILIC,Neg,4,Mix2,195.05048,10.79,8.8,D-Gluconic acid
+Sugar,Glucose-1-Phosphate,C6H13O9P,HILIC,Neg,4,Mix2,259.021897,13.45,10.7,D-Glucose 1-phosphate
+Sugar,Glucose-6-Phosphate,C6H13O9P,HILIC,Neg,4,Mix2,259.021897,14.12,10.7,D-Glucose 6-phosphate
+Other,Glucosylglycerol,C9H18O8,HILIC,Pos,4,Mix2,255.107995,10.6,10.6,Glucosylglycerol
+Amino Acid,Glutamic Acid,C5H9NO4,HILIC,Pos,4,Mix1,148.060984,7.3,7.3,Glutamic acid
+Amino Acid,Glutamine,C5H10N2O3,HILIC,Pos,4,Mix1,147.076968,7.3,7.3,Glutamine
+Amino Acid derivative,Glutamylphenylalanine,C14H18N2O5,HILIC,Neg,4,Mix2,293.113748,9.55,11.7,Glutamylphenylalanine
+Amino Acid derivative,Glutamylphenylalanine,C14H18N2O5,HILIC,Pos,4,Mix2,295.129398,11.7,11.8,Glutamylphenylalanine
+Sulfur,Glutathione,C10H17N3O6S,HILIC,Pos,4,Mix1,308.091634,12.1,12.1,Glutathione
+Sulfur,"Glutathione Disulfide, Oxidized",C20H32N6O12S2,HILIC,Pos,4,Mix2,613.159793,21.3,21.3,Glutathione Disulfide
+Redox,Glycerol-3-Phosphate,C3H9O6P,HILIC,Neg,4,Mix2,171.005853,13.07,8,Glycerophosphoric acid
+Other,Glycerophosphocholine,C8H21NO6P,HILIC,Pos,4,Mix1,258.110652,10.6,10.6,Glycerophosphocholine
+Amino Acid,Glycine,C2H5NO2,HILIC,Pos,4,Mix1,76.039854,5.2,5.2,Glycine
+Nucleic Acid,Guanine,C5H5N5O,HILIC,Neg,4,Mix2,150.041585,8.61,7.4,Guanine
+Nucleic Acid,Guanine,C5H5N5O,HILIC,Pos,4,Mix2,152.057235,7.5,7.5,Guanine
+Nucleic Acid,Guanosine,C10H13N5O5,HILIC,Neg,4,Mix2,282.083845,9.06,11.4,Guanosine
+Nucleic Acid,Guanosine,C10H13N5O5,HILIC,Pos,4,Mix2,284.099495,11.4,11.4,Guanosine
+Nucleic Acid,Guanosine Monophosphate (GMP),C10H14N5O8P,HILIC,Neg,4,Mix2,362.050178,13.85,13.8,Guanosine monophosphate
+Nucleic Acid,Guanosine Triphosphate (GTP),C10H16N5O14P3,HILIC,Neg,4,Mix2,521.982844,16.58,18.6,Guanosine triphosphate
+Amino Acid,Histidine,C6H9N3O2,HILIC,Pos,4,Mix1,156.077302,7.6,7.6,Histidine
+Other,Homarine,C7H7NO2,HILIC,Pos,4,Mix2,138.055503,7,7,Homarine
+Sulfur,Homocysteine Thiolactone,C4H7NOS,HILIC,Pos,4,Mix1,118.032661,6.4,6.4,Homocysteine Thiolactone
+Sulfur,Homocystine,C8H16N2O4S2,HILIC,Pos,4,Mix1,269.062977,11,11,Homocystine
+Amino Acid,Homoserine,C4H9NO3,HILIC,Pos,4,Mix2,120.066069,6.5,6.5,Homoserine
+Amino Acid derivative,Hordenine,C10H15NO,HILIC,Pos,4,Mix1,166.123189,7.9,7.9,Hordenine
+Other,Hydroxybutyryl coenzyme A (Hydroxybutyryl-CoA),C25H42N7O18P3S,HILIC,Neg,4,NA,852.144174,11.55,28.5,(S)-3-Hydroxybutyryl-CoA
+Amino Acid derivative,Hydroxylysine,C6H14N2O3,HILIC,Pos,4,Mix1,163.108268,7.8,7.8,Hydroxylysine
+Nucleic Acid,Hypoxanthine,C5H4N4O,HILIC,Neg,4,Mix2,135.030686,5.51,7,Hypoxanthine
+Nucleic Acid,Hypoxanthine,C5H4N4O,HILIC,Pos,4,Mix2,137.046336,7,7,Hypoxanthine
+Other,Imidazoleacrylic Acid,C6H6N2O2,HILIC,Neg,4,Mix1,137.035103,8.16,7,Imidazoleacrylic acid
+Other,Imidazoleacrylic Acid,C6H6N2O2,HILIC,Pos,4,Mix1,139.050753,7.1,7.1,Imidazoleacrylic acid
+Phytohormones,Indole-3-Carbinol,C9H9NO,HILIC,Neg,4,NA,146.060589,2.4,7.3,Indole-3-carbinol
+Phytohormones,Indole-3-Pyruvic Acid,C9H9NO,HILIC,Neg,4,NA,202.050419,2.38,9,Indolepyruvic acid
+Nucleic Acid,Inosine,C10H12N4O5,HILIC,Neg,4,Mix1,267.072946,7.57,10.9,Inosine
+Nucleic Acid,Inosine,C10H12N4O5,HILIC,Pos,4,Mix1,269.088596,11,11,Inosine
+Sulfur,Isethionic Acid,C2H6O4S,HILIC,Neg,4,Mix2,124.990857,7.2,6.7,Isethionic acid
+Other,Isobutyryl-L-Carnitine,C11H21NO4,RP,Pos,4,NA,232.154884,1.34,NA,Isobutyryl-L-carnitine
+Amino Acid,Isoleucine,C6H13NO2,HILIC,Pos,4,Mix1,132.102454,6.9,6.9,Isoleucine
+Organic Acid,Ketoglutaric Acid,C5H6O5,HILIC,Neg,4,Mix1,145.0137,10.85,7.3,Ketoglutaric acid
+Sulfur,L-Homocysteine,C4H9NO2S,HILIC,Pos,4,Mix2,136.043226,7,7,L-Homocysteine
+Amino Acid derivative,L-Pyroglutamic Acid,C5H7NO3,HILIC,Neg,4,Mix1,128.034768,7.97,6.7,L-Pyroglutamic acid
+Amino Acid derivative,L-Pyroglutamic Acid,C5H7NO3,HILIC,Pos,4,Mix1,130.050419,6.8,6.8,L-Pyroglutamic acid
+Sugar,Lactose,C12H22O11,HILIC,Neg,4,NA,341.10839,12.53,13.1,Lactose
+Sugar,Lactose,C12H22O11,HILIC,Pos,4,NA,343.12404,13.2,13.2,Lactose
+Amino Acid,Leucine,C6H13NO2,HILIC,Pos,4,Mix2,132.102454,6.9,6.9,Leucine
+Organic Acid,Lipoic Acid,C8H14O2S2,HILIC,Neg,4,Mix1,205.035699,2.42,9.1,Lipoic acid
+Amino Acid,Lysine,C6H14N2O2,HILIC,Pos,4,Mix1,147.113353,7.3,7.3,Lysine
+Organic Acid,Malic Acid,C4H6O5,HILIC,Neg,4,Mix1,133.0137,11.97,6.9,Malic acid
+Other,Malonyl Coenzyme A (Malonyl-CoA),C24H38N7O19P3S,HILIC,Neg,4,NA,852.107789,13.53,28.5,Malonyl-CoA
+Sugar,Maltose,C12H22O11,HILIC,Neg,4,NA,341.10839,12.31,13.1,Maltose
+Other,Melamine,C3H6N6,HILIC,Pos,4,Mix1,127.073219,6.7,6.7,Melamine
+Amino Acid,Methionine,C5H11NO2S,HILIC,Pos,4,Mix1,150.058876,7.4,7.4,Methionine
+Sulfur,Methionine Sulfoxide,C5H11NO3S,HILIC,Pos,4,Mix1,166.053791,7.9,7.9,Methionine Sulfoxide
+Other,Methylmalonyl Carnitine,C11H19NO6,HILIC,Pos,4,Mix1,262.129063,10.8,10.8,Methylmalonyl carnitine
+Other,Methylmalonyl Coenzyme A (Methylmalonyl-CoA),C25H40N7O19P3S,HILIC,Neg,4,NA,866.123439,13.18,28.9,D-Methylmalonyl-CoA
+Organic Acid,Methylphosphonic Acid,CH5O3P,HILIC,Neg,4,Mix1,94.989808,11,5.8,Methylphosphonic acid
+Other,Muramic Acid,C9H17NO7,HILIC,Pos,4,Mix1,252.108329,10.5,10.5,Muramic Acid
+Amino Acid derivative,N-Acetyl-Serine,C5H9NO4,HILIC,Pos,4,Mix1,148.060984,7.3,7.3,N-Acetyl-Serine
+Sulfur,N-Acetyl-Taurine,C4H9NO4S,HILIC,Neg,4,Mix2,166.017406,3.74,7.9,N-Acetyltaurine
+Sulfur,N-Methyltaurine,C3H9NO3S,HILIC,Pos,4,Mix2,140.038141,7.1,7.1,N-methyltaurine
+Amino Acid derivative,N(epsilon)-Acetyl-Lysine,C8H16N2O3,HILIC,Pos,4,Mix1,189.123918,8.6,8.6,N(epsilon)-Acetyl-lysine
+Redox,Nicotinamide Adenine Dinucleotide (NAD),C21H27N7O14P2,HILIC,Neg,4,Mix2,662.101304,10.6,22.8,Nicotinamide adenine dinucleotide (NAD)
+Redox,Nicotinamide Adenine Dinucleotide +H (NADH),C21H29N7O14P2,HILIC,Neg,4,Mix2,664.116954,11.26,22.8,Nicotinamide adenine dinucleotide +H (NADH)
+Redox,Nicotinamide Adenine Dinucleotide Phosphate (NADP),C21H29N7O17P3,HILIC,Neg,4,Mix2,742.067637,12.74,25.2,Nicotinamide adenine dinucleotide phosphate (NADP)
+Redox,Nicotinamide Adenine Dinucleotide Phosphate (NADP),C21H29N7O17P3,HILIC,Neg,4,Mix2,742.067637,12.74,25.2,Nicotinamide adenine dinucleotide phosphate +H (NADPH)
+Redox,Nicotinamide Adenine Dinucleotide Phosphate +H (NADPH),C21H29N7O17P3,HILIC,Neg,4,Mix2,744.083287,13.35,25.2,Nicotinamide adenine dinucleotide phosphate (NADP)
+Redox,Nicotinamide Adenine Dinucleotide Phosphate +H (NADPH),C21H29N7O17P3,HILIC,Neg,4,Mix2,744.083287,13.35,25.2,Nicotinamide adenine dinucleotide phosphate +H (NADPH)
+Vitamins,Nicotinic Acid (Vit B3),C6H5NO2,HILIC,Pos,4,NA,124.039854,6.6,6.6,Nicotinic acid (Vit B3)
+Organic Acid,Orotic Acid,C5H4N2O4,HILIC,Neg,4,Mix1,155.009283,4.2,7.6,Orotic acid
+Organic Acid,Oxalic Acid,C2H2O4,HILIC,Neg,4,Mix1,88.987485,13.24,5.6,Oxalic acid
+Organic Acid,Phosphoenolpyruvate (PEP),C3H5O6P,HILIC,Neg,4,Mix1,166.974553,13.87,7.9,Phosphoenolpyruvate (PEP)
+Sugar,Phosphoglyceric Acid,C3H7O7P,HILIC,Neg,4,Mix2,184.985118,14.76,8.5,Phosphoglyceric acid
+Amino Acid,Proline,C5H9NO2,HILIC,Pos,4,Mix1,116.071154,6.4,6.4,Proline
+Sulfur,Propanesulfonate,C3H7O3S,HILIC,Neg,4,Mix2,123.011592,2.81,6.6,Propanesulfonate
+Sugar,Propionyl Coenzyme A (Propionyl-CoA),C24H40N7O17P3S,HILIC,Neg,4,NA,822.133609,8.83,27.6,Propionyl-CoA
+Other,Propionyl-L-Carnitine,C10H19NO4,HILIC,Pos,4,Mix1,218.139234,9.4,9.4,Propionyl-L-carnitine
+Redox,Riboflavin Monophosphate (Vit B2 Phosphate),C17H21N4O9P,HILIC,Neg,4,Mix2,455.096794,8.6,16.6,Riboflavin monophosphate
+Redox,Riboflavin Monophosphate (Vit B2 Phosphate),C17H21N4O9P,HILIC,Pos,4,Mix2,457.112444,16.6,16.6,Riboflavin monophosphate
+Sugar,Ribose-5-Phosphate,C5H11O8P,HILIC,Neg,4,Mix2,229.011333,13.29,9.8,Ribose 5-phosphate
+Other,Salicylic Acid,C7H6O3,HILIC,Neg,4,Mix1,137.02387,2.2,7,Salicylic acid
+Amino Acid derivative,Sarcosine,C3H7NO2,HILIC,Pos,4,Mix2,90.055504,5.6,5.6,Sarcosine
+Amino Acid,Serine,C3H7NO3,HILIC,Pos,4,Mix1,106.050419,6.1,6.1,Serine
+Organic Acid,Succinic Acid,C4H6O4,HILIC,Neg,4,Mix1,117.018785,11.9,6.4,Succinic acid
+Other,Succinyl Coenzyme A (Succinyl-CoA),C25H40N7O19P3S,HILIC,Neg,4,NA,866.123439,12.97,28.9,Succinyl-CoA
+Amino Acid derivative,Succinylglycine,C6H9NO5,HILIC,Pos,4,Mix2,176.055899,8.2,8.2,Succinylglycine
+Sulfur,Sulfanilic Acid,C6H7NO3S,HILIC,Neg,4,Mix1,172.006841,7.23,8.1,Sulfanilic acid
+Sulfur,Sulfoacetic Acid,C2H4O5S,HILIC,Neg,4,Mix2,138.970122,13.9,7.1,Sulfoacetic acid
+Sulfur,Taurocholic Acid,C26H44NNaO7S,HILIC,Pos,4,Mix2,516.299499,1.5,18.4,Sodium taurocholate
+Vitamins,Thiamine Monophosphate (Vit B1 Phosphate),C12H18N4O4PS,HILIC,Pos,4,Mix1,345.078641,13.3,13.3,Thiamine monophosphate
+Vitamins,Thiamine Pyrophosphate (Vit B1 Phosphate),C12H19N4O7P2S,HILIC,Pos,4,Mix1,425.044969,15.7,15.7,Thiamine pyrophosphate
+Sugar,Threonic Acid,C4H8O5,HILIC,Neg,4,Mix2,135.02935,10.37,7,Threonic acid
+Amino Acid,Threonine,C4H9NO3,HILIC,Pos,4,Mix1,120.066069,6.5,6.5,Threonine
+Nucleic Acid,Thymidine,C10H14N2O5,HILIC,Neg,4,Mix1,241.082448,3.27,10.1,Thymidine
+Nucleic Acid,Thymine,C5H6N2O2,HILIC,Neg,4,Mix2,125.035103,3.02,6.7,Thymine
+Nucleic Acid,Thymine,C5H6N2O2,HILIC,Pos,4,Mix2,127.050753,6.7,6.7,Thymine
+Amino Acid derivative,trans-Hydroxyl-Proline,C5H9NO3,HILIC,Pos,4,Mix1,132.066069,6.9,6.9,trans Hydroxyl proline
+Other,Trehalose,C12H22O11,HILIC,Neg,4,Mix2,341.10839,13,13.1,Trehalose
+Amino Acid derivative,Trimethyl-L-lysine,C9H20N2O2,HILIC,Pos,4,Mix2,189.160303,8.6,8.6,"N6,N6,N6-Trimethyl-L-lysine"
+Other,Trimethylamine-N-oxide,C3H9NO,HILIC,Pos,4,Mix2,76.076239,5.2,5.2,Trimethylamine N-oxide
+Amino Acid derivative,Trimethylammonium Propionate (TMAP),C6H13NO2,HILIC,Pos,4,Mix2,132.1018,6.9,6.9,Trimethylammonium propionate (TMAP)
+Amino Acid derivative,Turicine,C7H13NO3,HILIC,Pos,4,NA,160.097369,7.7,7.7,Turicine
+Amino Acid,Tyrosine,C9H11NO3,HILIC,Pos,4,Mix1,182.081719,8.4,8.4,Tyrosine
+Nucleic Acid,Uracil,C4H4N2O2,HILIC,Neg,4,Mix2,111.019453,4,6.2,Uracil
+Nucleic Acid,Uridine,C9H12N2O6,HILIC,Neg,4,Mix2,243.061713,6.02,10.2,Uridine
+Sugar,Uridine Diphosphate Glucosamine (UDP-Glucosamine),C17H27N3O17P2,HILIC,Neg,4,Mix2,606.073753,12.75,21.1,Uridine diphosphate (UDP)-glucosamine
+Sugar,Uridine Diphosphate Glucose (UDP-Glucose),C15H24N2O17P2,HILIC,Neg,4,Mix2,565.047204,13.59,19.9,Uridine diphosphate (UDP)-glucose
+Amino Acid,Valine,C5H11NO2,HILIC,Pos,4,Mix1,118.086804,6.4,6.4,Valine
+Sulfur,2-Hydroxy-4-(methylthio)butyric Acid,C5H10O3S,HILIC,Neg,5,Mix1,149.027242,2.69,7.4,2-Hydroxy-4-(methylthio)butyric acid
+Amino Acid derivative,Acetylglycine,C4H7NO3,HILIC,Neg,5,Mix2,116.034769,7.81,6.4,Acetylglycine
+Internal Standard,"Adenosine Monophosphate, 15N5 (AMP, 15N5)",C10H13N(15)5O7P,HILIC,Neg,5,NA,351.0411,11.59,13.4,"Adenosine monophosphate, 15N5"
+Internal Standard,"Alpha-Tocopherol, D6 (Vit E, D6)",C29H(2)6H44O2,RP,Pos,5,NA,437.424,14.22,16,"alpha-Tocopherol, 2H6"
+Sulfur,Choline Sulfate,C5H13NO4S,HILIC,Pos,5,Mix1,184.0638,7,8.4,Choline sulfate
+Amino Acid derivative,Cysteinesulfinic Acid,C3H7NO4S,HILIC,Neg,5,Mix2,152.001756,10.74,7.5,Cysteinesulfinic acid
+Amino Acid derivative,Cysteinesulfinic Acid,C3H7NO4S,HILIC,Pos,5,Mix2,154.017406,7.5,7.5,Cysteinesulfinic acid
+Amino Acid derivative,Cysteinylgylcine (Cys-Gly),C5H10N2O3S,HILIC,Pos,5,Mix1,179.04904,8.3,8.3,Cysteinylgylcine (Cys-Gly)
+Internal Standard,"DL-Alanine, D3",C3H4H(2)3NO2,HILIC,Pos,5,NA,93.0738,5.7,5.7,"L-Alanine, 2H3"
+Internal Standard,"Eicosapentaenoic Acid, D5 (EPA, D5)",C20H26H(2)5O2,RP,Pos,5,NA,308.2632,11.67,12.2,"Eicosapentaenoic acid, 2H5"
+Sugar,Glucosamine,C6H13NO5,HILIC,Pos,5,Mix1,180.087199,8.3,8.3,Glucosamine
+Internal Standard,"Indole-3-Acetic Acid, D5 (IAA, D5)",C10H(2)5H4NO2,RP,Pos,5,NA,181.1021,4.95,8.3,"Indole-3-acetic acid, 2H5"
+Sulfur,Keto-alpha-(methylthio)butyric Acid,C5H7O3S,HILIC,Neg,5,Mix1,147.011592,2.59,7.3,Keto-alpha-(methylthio)butyric acid
+Sugar,N-Acetyl-Muramic Acid,C11H19NO8,HILIC,Neg,5,Mix2,292.103244,3.35,11.7,N-Acetylmuramic acid
+Sugar,N-Acetyl-Muramic Acid,C11H19NO8,HILIC,Pos,5,Mix2,294.118894,11.7,11.7,N-Acetylmuramic acid
+Amino Acid derivative,Ophthalmic Acid,C11H19N3O6,HILIC,Pos,5,Mix1,290.135212,11.6,11.6,Ophthalmic Acid
+Amino Acid,Ornithine,C5H12N2O2,HILIC,Pos,5,Mix1,133.097703,6.9,6.9,Ornithine
+Amino Acid derivative,Propionylglycine,C5H9NO3,HILIC,Neg,5,Mix2,130.050419,5.52,6.8,Propionylglycine
+Other,Pyridinedicarboxylic Acid,C7H5NO4,HILIC,Pos,5,Mix2,168.029684,7.9,7.9,"2,3-Pyridinedicarboxylic acid"
+Lignin,Resorcylic Acid,C7H6O4,HILIC,Neg,5,Mix2,153.018785,4.08,7.5,Resorcylic acid
+Other,Shikimic Acid,C7H10O5,HILIC,Neg,5,Mix1,173.045,10.97,8.1,Shikimic acid
+Sugar,Sucrose,C12H22O11,HILIC,Neg,5,Mix1,341.10839,11.93,13.1,Sucrose
+Internal Standard,"Sucrose, 13C12",C(13)12H22O11,HILIC,Neg,5,NA,353.1497,11.77,13.5,"Sucrose, 13C12"
+Sulfur,Taurine,C2H7NO3S,HILIC,Neg,5,Mix2,124.006841,11.13,6.6,Taurine
+Sulfur,Taurine,C2H7NO3S,HILIC,Pos,5,Mix2,126.022491,6.7,6.7,Taurine
+Sulfur,Taurocyamine,C3H9N3O3S,HILIC,Pos,5,Mix1,168.0437,12,7.9,Taurocyamine
+Internal Standard,"Trehalose, 13C12",C(13)12H22O11,HILIC,Neg,5,NA,353.1497,12.63,13.5,"Trehalose, 13C12"
+Other,Dihydroxyacetone Phosphate (DHAP),C3H7O6P,HILIC,Neg,6,Mix2,168.990203,12.86,8,Dihydroxyacetone phosphate
+Sulfur,Hypotaurine,C2H7NO2S,HILIC,Pos,6,Mix2,110.027576,6.2,6.2,Hypotaurine
+Sugar,N-Acetylglucosamine,C8H15NO6,HILIC,Pos,6,Mix2,222.097764,9.6,9.6,N-Acetylglucosamine
+Sulfur,Sulfoquinovose,C6H12O8S,HILIC,Neg,6,Mix2,243.0174635,10.3,10.2,Sulfoquinovose
+Internal Standard,"Thymine, D4",C5H(2)4H2N2O2,HILIC,Neg,6,NA,129.0602,3.06,6.8,"Thymine, 2H4"
+Sulfur,Amino Hydroxypropanesulfonate,C3H9NO4S,HILIC,Neg,7.5,Mix2,154.016857,11.5,7.5,Amino hydroxypropanesulfonate
+Sulfur,Cysteinolic Acid,C3H9NO4S,HILIC,Neg,7.5,Mix2,154.0174039,9.5,7.5,Cysteinolic acid
+Other,Ectoine,C6H10N2O2,HILIC,Neg,8,Mix2,141.066403,9.25,7.1,Ectoine
+Other,Ectoine,C6H10N2O2,HILIC,Pos,8,Mix2,143.082053,7.2,7.2,Ectoine
+Internal Standard,"Uracil, 15N2-D2",C4H(2)2H2N(15)2O2,HILIC,Neg,8,NA,115.0261,3.73,6.4,"Uracil, 15N2, 2H2"
+Internal Standard,"Succinic Acid, D4",C4H(2)4H2O4,HILIC,Neg,10,NA,121.0444,11.9,6.5,"Succinic acid, 2H4"
+Other,Trimethylamine,C3H9N,HILIC,Pos,10,Mix1,60.081324,4.7,4.7,Trimethylamine
+Sulfur,Sulfolactic Acid,C3H6O6S,HILIC,Neg,16,Mix2,168.980687,13.28,8,Sulfolactic acid
+Internal Standard,"Arachidonic Acid, D8",C20H(2)8H24O2,RP,Pos,20,NA,313.2977,11.95,12.3,"Arachidonic acid, 2H8"
+Other,Arsenobetaine,C5H11AsO2,RP,Pos,4,NA,179.005326,0.7,NA,Arsenobetaine
+Other,B-Ionylidene-Acetaldehyde,C15H22O,RP,Pos,NA,NA,219.17489,10.86,NA,beta-Ionylidene acetaldehyde
+Other,Beta-Apo-8'-Carotenal,C30H40O,RP,Pos,NA,NA,417.31574,14.56,NA,beta-Apo-8'-carotenal
+Other,Beta-Cyclocitral,C10H16O,RP,Pos,NA,NA,153.12794,9.4,NA,beta-Cyclocitral
+Other,Beta-Ionone,C13H20O,RP,Pos,NA,NA,193.15924,9.73,NA,beta-Ionone
+Other,Cholesterol,C27H46O,RP,Pos,NA,NA,387.36269,8.5,NA,Cholesterol
+Amino Acid,Cysteine,C3H7NO2S,HILIC,Pos,NA,NA,122.027576,NA,6.6,L-Cysteine
+Nucleic Acid,Deoxyadenosine,C10H13N5O3,RP,Pos,4,NA,252.109665,1.16,NA,Deoxyadenosine
+Lignin,Ethyl-4-Aminobenzoate,C9H11NO2,HILIC,Pos,0.25,NA,166.086804,7.9,7.9,Ethyl 4-aminobenzoate
+Sugar,Glucosamine,C6H13NO5,RP,Pos,5,NA,180.087199,0.57,NA,Glucosamine
+Other,Glycerophosphocholine,C8H21NO6P,RP,Pos,4,NA,258.110652,0.57,NA,Glycerophosphocholine
+Other,Hordenine,C10H15NO,RP,Pos,4,NA,166.123189,1.27,NA,Hordenine
+Nucleic Acid,Inosine,C10H12N4O5,RP,Pos,4,NA,269.088596,1.06,NA,Inosine
+Amino Acid,Kynurenine,C10H12N2O3,HILIC,Pos,0.25,NA,209.092618,9.2,9.2,Kynurenine
+Sugar,Maltotetraose,C24H42O21,HILIC,Neg,NA,NA,665.21404,13.78,22.9,Maltotetraose
+Sugar,Maltotriose,C18H32O16,HILIC,Neg,NA,NA,503.161215,13.03,18,Maltotriose
+Amino Acid derivative,Ophthalmic Acid,C11H19N3O6,RP,Pos,5,NA,290.135212,9.58,NA,Ophthalmic Acid
+Sulfur,S-Farnesyl-L-Cysteine Methyl Ester,C19H33NO2S,HILIC,Pos,0.5,NA,340.231026,13.1,13.1,S-Farnesyl-L-cysteine Methyl Ester
+Vitamins,trans-Retinal,C20H28O,RP,Pos,0.25,NA,285.22184,12.32,NA,trans Retinal
+Amino Acid,Tyrosine,C9H11NO3,RP,Pos,4,NA,182.081719,1.08,NA,Tyrosine
+Sugar,Fructose-6-Phosphate,C6H13O9P,HILIC,Neg,4,Mix1,,,,D-Fructose 6-phosphate

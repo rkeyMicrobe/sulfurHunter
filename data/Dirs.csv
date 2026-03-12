@@ -1,0 +1,3 @@
+,FractionList,FractionDIR,ResultsDIR,DataDIR,SResults
+HILICNeg,HILICNeg,./data/TEST/hilic,./results/TEST/hilic,./data/TEST/hilic/mzData_Files,./results/TEST/hilic/sulfur_CleanHits
+HILICPos,HILICPos,./data/TEST/hilic,./results/TEST/hilic,./data/TEST/hilic/mzData_Files,./results/TEST/hilic/sulfur_CleanHits
